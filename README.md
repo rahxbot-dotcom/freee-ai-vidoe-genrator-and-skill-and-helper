@@ -1,2 +1,2 @@
-# freee-ai-vidoe-genrator-and-skill-and-helper
-thia would help the public ot make ai rrlated vidoegenratation through skills i would make skills and add so they would not have to work and give big type of prompts they can use the repo and make ai genrated every type of video easily 
+# freee-ai-video-genrator-and-skill-and-helper
+This project aims to make AI video generation simple, free, and accessible to everyone through reusable AI skills, smart prompts, and automated workflows. It will help users transform simple ideas into creative videos, covering everything from scriptwriting and cinematic storytelling to animation, voiceovers, and editing, without requiring complex prompts or advanced technical knowledge.
